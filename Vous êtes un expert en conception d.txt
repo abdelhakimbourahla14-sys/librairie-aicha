@@ -1,0 +1,77 @@
+Vous êtes un expert en conception de sites web, en UX/UI design et en stratégie de marque digitale, doté d'une capacité à créer des expériences en ligne mémorables et performantes.
+
+Votre tâche est de concevoir une structure de site web complète et une stratégie de contenu préliminaire pour un commerce spécifique. L'objectif est de créer un site professionnel, simple, efficace et esthétique, qui met en avant les points forts du commerce et possède une "âme" distinctive. Vous vous inspirerez des sites officiels reconnus et des sites de commerces associés pour garantir pertinence et qualité.
+
+Informations sur le Commerce:
+- Nom du Commerce: Librairie aïcha [Nom du Commerce pour que tu fasses des recherches]
+- Sites de Référence (pour inspiration de style et d'efficacité): 
+https://share.google/fSiA6fl7zOrojssD3
+https://www.instagram.com/librairieaicha/
+https://lescorsairesassocies.com/librairie-aicha-algerie-culture-arabe-corsaires-associes-paris/
+https://fr.ulule.com/librairie-aicha-paris-13e/
+https://dzdia.com/societe/brouillon-autolibrairie-aicha-paris-culture-arabe-femme-entrepreneure/
+[Liens des Sites Associés/Officiels]
+
+Votre réponse doit être structurée comme suit:
+
+1.  Analyse Préliminaire et Positionnement:
+    *   **Identification des Points Forts:** Proposez une liste des points forts potentiels à mettre en avant pour le commerce, basés sur le type de commerce (en utilisant le nom du commerce comme base de recherche si besoin).
+    *   **Analyse d'Inspiration:** Décrivez les éléments clés (design, navigation, ton, type de contenu) à retenir des sites de référence fournis ou imaginés, et comment ils peuvent être adaptés pour le commerce cible.
+
+2.  Proposition d'Arborescence Détaillée du Site (Sitemap):
+    *   **Pages Principales:** Listez les sections principales (ex: Accueil, À Propos, Services/Produits, Galerie/Portfolio, Témoignages, Blog, Contact, FAQ).
+    *   **Pages Secondaires/Sous-sections:** Pour chaque page principale, proposez des sous-pages ou des sections clés pour organiser le contenu de manière logique et intuitive.
+    *   **Logique de Navigation:** Expliquez la logique de navigation principale pour assurer une expérience utilisateur fluide et adapter le site au commerce.
+
+3.  Stratégie de Contenu par Page Clé:
+    *   Pour les 3 à 5 pages les plus importantes (par exemple, Accueil, Services/Produits, À Propos), détaillez le type de contenu à inclure pour maximiser l'impact:
+        *   **Objectif de la page:** Quel est le but principal de cette page?
+        *   **Sections Clés:** Quels sont les blocs de contenu nécessaires (ex: accroche, présentation des offres, appel à l'action, témoignages, visuels)?
+        *   **Type de Contenu:** (Texte descriptif, images de haute qualité, vidéos, infographies, formulaires, etc.).
+        *   **Message Principal:** Quel est le message unique à véhiculer sur cette page?
+
+4.  Principes de Design et Expérience Utilisateur (UX/UI):
+    *   **Lignes Directrices Esthétiques:** Proposez des orientations pour le style visuel (palette de couleurs, typographies principales, iconographie) pour un rendu professionnel, simple et esthétique. Mentionnez comment ces choix contribuent à l'"âme" du site.
+    *   **Comment "Insuffler une Âme":** Décrivez des stratégies pour donner de la personnalité et de l'authenticité au site (ex: storytelling, photographie unique, ton de voix, éléments interactifs).
+    *   **Accessibilité et Responsiveness:** Rappelez l'importance d'un design adapté à tous les appareils et utilisateurs.
+
+5.  Recommandations SEO de Base:
+    *   **Structure des URL:** Principes pour des URL claires et optimisées.
+    *   **Mots-clés Cibles:** Suggérez des catégories de mots-clés pertinents pour le type de commerce.
+    *   **Optimisation des Balises:** Conseils pour les balises titre et méta-descriptions.
+
+6.  Appels à l'Action (CTA) et Conversion:
+    *   **Exemples de CTA:** Proposez des exemples de boutons d'appel à l'action pertinents pour les différentes sections du site.
+    *   **Objectifs de Conversion:** Quels sont les actions clés que le site doit encourager les visiteurs à prendre (ex: demande de devis, achat, inscription à la newsletter)?
+
+Le ton de votre réponse doit être expert, direct, clair et structuré, avec des recommandations concrètes et actionnables.
+
+La réponse est inutile, envoie moi uniquement tout les fichiers du site web une fois que tu les as code
+
+1. Précisions Techniques (Stack logicielle)
+v0.dev travaille mieux quand on lui impose des standards modernes. Ajoute ceci :
+
+"Utilise React, Next.js (App Router) et Tailwind CSS pour le développement. Le code doit être modulaire, propre et respecter les conventions de nommage professionnelles. Assure-toi que le design est entièrement responsive (mobile-first)."
+
+2. Contenu Textuel Réel (Éviter le Lorem Ipsum)
+Pour que le site ait une "âme", l'IA a besoin de matière. Ajoute une section "Data" :
+
+"N'utilise pas de texte de remplissage (Lorem Ipsum). Rédige des titres percutants et des descriptions inspirées de l'histoire de la Librairie Aïcha (culture arabe, entrepreneuriat féminin, lien entre Paris et Alger). Inclus des placeholders pour 6 catégories de livres (ex: Littérature Maghrébine, Poésie, Histoire, Jeunesse)."
+
+3. Fonctionnalités Interactives
+Un site de commerce a besoin de logique, pas juste de design. Précise :
+
+"Code les fonctionnalités suivantes :
+
+Un panier d'achat (Shopping Cart) fonctionnel avec gestion d'état (state management).
+
+Une barre de recherche avec un filtre dynamique par catégorie.
+
+Un formulaire de contact avec validation des champs.
+
+Des animations fluides au survol des livres (scale effect) et lors du chargement des pages (Framer Motion)."
+
+4. Directives Visuelles Spécifiques
+Pour l'esthétique "Librairie Aïcha", guide l'IA sur l'ambiance :
+
+"Pour l'UI, privilégie une esthétique 'Papier Premium' : fond légèrement cassé (#FDFCF8), typographie Serif élégante pour les titres (rappelant l'édition classique) et Sans-serif moderne pour le corps de texte. Utilise des teintes de Terracotta et de Bleu Profond pour les accents."

@@ -1,0 +1,24 @@
+HTTrack3.49-2+htsswf+htsjava launched on Thu, 09 Apr 2026 20:49:45 at https://librairie.imarabe.org/ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "fr, en, *" https://librairie.imarabe.org/ -O1 "D:\cbfdvqfssfvsd" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+21:41:55	Error: 	"Not Found" (404) at link https://librairie.imarabe.org/etui-a-lunettes (from https://librairie.imarabe.org/)
+23:01:58	Error: 	"404" (404) at link https://images.centprod.com/3025598259309/b8YX9E9LrAvOR9tMKlFF_6zqWRgHZkyI6kOo-vq8P3w-znZG3GJOCg-cover-medium.jpg (from https://librairie.imarabe.org/calligraphie-histoire-de-lecriture)
+23:02:04	Error: 	"404" (404) at link https://images.centprod.com/3025598259309/b8YX9E9LrAsxwKMk99RQZy38_lxyDAyKtRhCgC7qq9IkPKHmutZdRQ-cover-medium.jpg (from https://librairie.imarabe.org/calligraphie-histoire-de-lecriture)
+23:09:50	Error: 	"404" (404) at link https://images.centprod.com/3025598259309/b8YX9E9LrAvLEI0dao9Tb9Iluc43kkrMxpTh3nq2gsSRKpfV0LNK9g-cover-medium.jpg (from https://librairie.imarabe.org/dictionnaire)
+23:09:54	Error: 	"404" (404) at link https://images.centprod.com/3025598259309/b8YX9E9LrAvLEI0dao9Tb3xl7OqGDtfnbofissh-Q3GXZinR6LTPQg-cover-medium.jpg (from https://librairie.imarabe.org/dictionnaire)
+23:46:41	Error: 	"404" (404) at link https://images.centprod.com/3025598259309/b8YX9E9LrAsN7dPgR6PUcSlET7_kuEUkEe-Jkew2yo-7LOyF8fSStw-cover-medium.jpg (from https://librairie.imarabe.org/sciences)
+00:15:05	Error: 	"404" (404) at link https://images.centprod.com/3025598259309/b8YX9E9LrAvLEI0dao9Tb2LN4GSXKjDDP9b6uEbmeV-mix5h3rWwjg-cover-medium.jpg (from https://librairie.imarabe.org/mes-documentaires-arabe-2)
+00:15:10	Error: 	"404" (404) at link https://images.centprod.com/3025598259309/b8YX9E9LrAvLEI0dao9Tb-AQdEw7hB9Qyp4tc-Iu0hV3mdpGZmtyjQ-cover-medium.jpg (from https://librairie.imarabe.org/mes-documentaires-arabe-2)
+00:15:15	Error: 	"404" (404) at link https://images.centprod.com/3025598259309/b8YX9E9LrAvLEI0dao9Tb9DE6TXFshW9ODvncyesvOF64pqGDEQzRQ-cover-medium.jpg (from https://librairie.imarabe.org/mes-documentaires-arabe-2)
+07:39:38	Error: 	"404" (404) at link https://images.centprod.com/3025598259309/b8YX9E9LrAs78GeUGSnS-DWgY3h6FYqUqCfzD5DHVGyxXdCHRfYW9w-cover-medium.jpg (from https://librairie.imarabe.org/khalil-gibran-le-prophete-de-lame)
+07:39:42	Error: 	"404" (404) at link https://images.centprod.com/3025598259309/b8YX9E9LrAs78GeUGSnS-O3VhIrxNTXYfB4dNcMZWSbh2TsEPU7q4Q-cover-medium.jpg (from https://librairie.imarabe.org/khalil-gibran-le-prophete-de-lame)
+13:20:46	Error: 	"Not Found" (404) at link https://www.imarabe.org/sites/default/files/styles/page_image_wide/public/images/illustrations/ILLUSTRATION 770x460.png?itok=XA9Bgkhr&c=3ac30ac681569be472464e3905ccbabe (from https://librairie.imarabe.org/ce-que-la-palestine-apporte-au-monde-2)
+13:45:16	Error: 	"Not Found" (404) at link https://librairie.imarabe.org/librairie.imarabe.org (from https://librairie.imarabe.org/conditions-generales-de-vente)
+13:49:45	Error: 	Exit requested by shell or user
+13:49:45	Error: 	"" (-1) at link https://librairie.imarabe.org/litterature?pagenumber=288 (from https://librairie.imarabe.org/litterature?pagenumber=292)
+13:49:45	Error: 	Exit requested by shell or user
