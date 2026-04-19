@@ -9,48 +9,48 @@ import { Footer } from '@/components/footer'
 import { Button } from '@/components/ui/button'
 import { newsletters } from '@/lib/newsletter-data'
 
+import { NewsletterCarousel } from '@/components/newsletter-carousel'
+
 export default function NewsletterPage() {
   return (
     <>
       <Header />
       
       <main className="min-h-screen pt-24">
-        {/* Hero Section */}
-        <section className="relative py-20 overflow-hidden">
+        {/* Compact Hero Section */}
+        <section className="relative pt-12 pb-6 overflow-hidden">
           <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-background to-secondary/5" />
-          <div className="absolute -top-24 -right-24 w-96 h-96 bg-primary/10 rounded-full blur-3xl" />
-          <div className="absolute -bottom-24 -left-24 w-96 h-96 bg-secondary/10 rounded-full blur-3xl" />
-          
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
             <motion.div
-              initial={{ opacity: 0, y: 20 }}
+              initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="text-center max-w-3xl mx-auto"
             >
-              <motion.span
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                transition={{ delay: 0.2 }}
-                className="inline-block px-4 py-1.5 bg-primary/10 text-primary rounded-full text-sm font-medium mb-6"
-              >
-                Actualités & Culture
-              </motion.span>
-              <h1 className="font-serif text-4xl md:text-5xl lg:text-6xl font-bold mb-6 text-balance">
-                La Newsletter de la <span className="text-primary">Librairie Aïcha</span>
+              <h1 className="font-serif text-4xl md:text-6xl font-bold mb-4 tracking-tight">
+                La Newsletter <span className="text-primary italic">Aïcha</span>
               </h1>
-              <p className="text-lg text-muted-foreground leading-relaxed">
+              <p className="text-muted-foreground text-lg max-w-2xl mx-auto font-light">
                 Plongez au cœur de la littérature bilingue. Découvrez nos coups de cœur, 
-                nos prochaines rencontres et toute l'actualité culturelle de notre espace parisien.
+                nos prochaines rencontres et toute l'actualité culturelle.
               </p>
             </motion.div>
           </div>
         </section>
 
+        {/* Featured Carousel */}
+        <NewsletterCarousel />
+
         {/* Newsletter Grid */}
-        <section className="py-20">
+        <section className="py-20 bg-muted/20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div className="flex items-center justify-between mb-12">
+              <h2 className="font-serif text-3xl font-bold">Archives & Articles</h2>
+              <div className="h-px flex-1 bg-border mx-8 hidden md:block" />
+              <div className="text-sm font-medium text-muted-foreground bg-background px-4 py-2 rounded-full border border-border shadow-sm">
+                Explorez {newsletters.length} articles
+              </div>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-x-12 gap-y-16">
               {newsletters.map((newsletter, index) => (
                 <motion.article
                   key={newsletter.id}

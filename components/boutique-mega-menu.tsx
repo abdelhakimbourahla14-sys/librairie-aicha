@@ -44,10 +44,6 @@ export const megaMenuData = [
     title: 'MAISON & DÉCORATION',
     columns: [
       {
-        title: "Rituels de beauté",
-        links: ["Rituels de la nigelle d'Orient", "Rituels de la grenade", "Rituels du hammam", "Rituels de l'argan", "Rituels de la rose", "Rituels du jasmin", "Rituels du neroli de capri"]
-      },
-      {
         title: "Décoration",
         links: ["Astrolabes", "Art de la table", "Bougies"]
       },
@@ -71,19 +67,6 @@ export const megaMenuData = [
       {
         title: "Musique",
         links: ["CDs", "Vinyles", "Instruments"]
-      }
-    ]
-  },
-  {
-    title: 'NOS SÉLECTIONS',
-    columns: [
-      {
-        title: "Nouveautés",
-        links: []
-      },
-      {
-        title: "Coups de cœur",
-        links: []
       }
     ]
   }

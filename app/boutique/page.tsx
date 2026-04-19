@@ -47,7 +47,7 @@ function BoutiqueContent() {
               L'Artisanat & L'Édition du Monde Arabe
             </h1>
             <p className="text-muted-foreground">
-              Découvrez notre sélection exclusive : livres, décors, senteurs et manuscrits.
+              Explorez notre catalogue : livres, décors, senteurs et manuscrits.
             </p>
           </div>
         </div>
